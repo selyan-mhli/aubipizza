@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+html { scroll-behavior: smooth; }
+body { @apply bg-brand-cream text-brand-charcoal font-sans antialiased; }
+
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition-all duration-300 active:scale-95; }
+.btn-primary { @apply btn bg-brand-tomato text-white shadow-lg shadow-brand-tomato/30 hover:bg-brand-tomatoDark hover:-translate-y-0.5; }
+.btn-ghost { @apply btn border-2 border-brand-charcoal/10 text-brand-charcoal hover:border-brand-tomato hover:text-brand-tomato; }
+
+.reveal { opacity: 0; transform: translateY(24px); transition: all .8s ease-out; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+.card-hover { @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl; }
